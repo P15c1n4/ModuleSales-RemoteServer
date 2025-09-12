@@ -1,0 +1,34 @@
+{
+  "keys_v1":[
+    {
+      "user": "User-1",
+      "type": "Ultimate_valkyrie",
+      "end": 1754967600000,
+      "confirmed": false,
+      "account": [],
+      "confirmed_pc": false,
+      "mac": [],
+      "black_list_name": ["Char1","char2"],
+      "black_list_acc": ["1414","1415"],
+      "validate_key": "12345678a8b94708a4044e9812345678",
+      "encrypt_key": "12345678f2b4a38b0de822212345678",
+      "punished": 0,
+      "path": "./paid/ultimate/ultimate_valk_12345678a8b94708a4044e9812345678.json"
+    },
+    {
+      "user": "User-2",
+      "type": "Ultimate_lancer",
+      "end": 1756202322000,
+      "confirmed": true,
+      "account": ["1111"],
+      "confirmed_pc": true,
+      "mac": ["00:00:00:00:00:00","00:00:00:00:00:01"],
+      "black_list_name": [],
+      "black_list_acc": [],
+      "validate_key": "12345678e73746c6bea02b0512345678",
+      "encrypt_key": "1234567893864e278af7a95812345678",
+      "punished": 0,
+      "path": "./paid/generic/generic_ultimate_lancer.json"
+    }
+  ]
+}

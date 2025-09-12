@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro&display=swap" rel="stylesheet">
+    <title>FastScripts - Scripts de Elite</title>
+    <style>
+      body {
+        margin: 0;
+        #font-family: 'Courier New', monospace;
+        font-family: 'Anonymous Pro', monospace;
+        background-color: #0d0d0d;
+        color: #00ffcc;
+      }
+
+      header h1,
+      nav,
+      .hero,
+      .card,
+      .modal-content {
+        font-family: 'Anonymous Pro', monospace;
+      }
+
+      header {
+        background: #000;
+        padding: 20px;
+        text-align: center;
+        border-bottom: 2px solid #00ffcc;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        letter-spacing: 2px;
+        animation: glowFade 2.5s infinite;
+        text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc66;
+      }
+
+      nav {
+        background: #111;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        color: #00ffcc;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+      }
+
+      nav a:hover {
+        color: #ff00ff;
+      }
+
+      .hero {
+        padding: 60px 20px;
+        text-align: center;
+        background: radial-gradient(circle, #111 0%, #000 100%);
+      }
+
+      .hero h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 1.2em;
+        max-width: 600px;
+        margin: auto;
+      }
+
+      .scripts {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 40px 20px;
+        gap: 20px;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        background: #1a1a1a;
+        border: 1px solid #00ffcc;
+        border-radius: 5px;
+        padding: 20px;
+        width: 300px;
+        box-shadow: 0 0 10px #00ffcc33;
+        transition: transform 0.3s;
+      }
+
+      .card:hover {
+        transform: scale(1.05);
+      }
+
+      .card h3 {
+        margin-top: 0;
+        color: #ff00ff;
+      }
+
+      .card p {
+        font-size: 0.95em;
+        color: #ccc;
+      }
+
+      .card button {
+        background: #00ffcc;
+        color: #000;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 3px;
+        margin-top: auto;
+        width: 100px;
+      }
+
+      .card button:hover {
+        background: #ff00ff;
+        color: #fff;
+      }
+
+      footer {
+        font-family: 'Press Start 2P', monospace;
+        text-align: center;
+        padding: 20px;
+        background: #000;
+        border-top: 2px solid #00ffcc;
+        font-size: 0.5em;
+        color: #666;
+      }
+
+      /* Modal */
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 10;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        align-items: center;
+        justify-content: center;
+      }
+
+      .modal-content {
+        background: #111;
+        border: 2px solid #00ffcc;
+        padding: 20px;
+        max-width: 400px;
+        text-align: center;
+        color: #00ffcc;
+      }
+
+      #modalContato .modal-content {
+        background: #0a0a0a;
+        border: 2px solid #ff00ff;
+      }
+
+      .modal-content button {
+        margin-top: 15px;
+        background: #00ffcc;
+        color: #000;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 3px;
+      }
+
+      .modal-content button:hover {
+        background: #ff00ff;
+        color: #fff;
+      }
+
+      @keyframes glowFade {
+        0% {
+          opacity: 1;
+        }
+
+        50% {
+          opacity: 0.4;
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes subtleGlitch {
+        0% {
+          text-shadow: 1px 0 red, -1px 0 cyan;
+        }
+
+        50% {
+          text-shadow: -1px 0 red, 1px 0 cyan;
+        }
+
+        100% {
+          text-shadow: 1px 0 red, -1px 0 cyan;
+        }
+      }
+
+      .glitch {
+        animation: subtleGlitch 0.5s infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>FastScripts</h1>
+      <p>Elite Scripts for True Hardcore Players!</p>
+    </header>
+    <nav>
+      <a href="#">Scripts</a>
+      <a href="javascript:void(0)" onclick="abrirContato()">Contact</a>
+      <a href="#">About</a>
+    </nav>
+    <div class="modal" id="modalContato">
+      <div class="modal-content">
+        <h3 class="glitch">Discord Contact</h3>
+        <p>To purchase any of our products, request a custom script, or ask questions, contact us via <span style="color: #ff00ff">Discord: ★ diana_wizard ★</span>
+        </p>
+        <button onclick="fecharContato()">Close</button>
+      </div>
+    </div>
+    <section class="hero">
+      <h2>Enter the Underworld of Automation</h2>
+      <p>Stealth scripts, undetectable automations, exclusive exploits. All in one place. Max out your DPS, master farming, walk through walls, access areas and dungeons even GMs don’t know exist.</p>
+    </section>
+    <section class="scripts" id="scripts">
+      <div class="card">
+        <h3>Auto-class</h3>
+        <p>Rotation automation script. Play with just one key. Ideal for use with alternate characters. Stealth mode included. This script was designed to automatically execute rotations, making it easier to use on secondary characters and saving the player's time.</p>
+        <button onclick="window.open('https://www.youtube.com/watch?v=KNJn4tKf6ds', '_blank')">Video</button>
+      </div>
+      <div class="card">
+        <h3>Ultimate V2</h3>
+        <p>The most powerful skill emulation script ever seen in TERA: instant animations, impressive speed, extremely high HPM rate, DPS recovery, and no ghosts. Become the top 1 in your class. All of this, leaving no trace. Be the nightmare of the rankings.</p>
+        <button onclick="abrirContato()">Contact</button>
+      </div>
+      <div class="card">
+        <h3>Custom Scripts</h3>
+        <p style="font-size: 0.5em">In addition to the listed scripts, we also offer custom development for automations, exploits, teleports, auto-x, and more. Prices vary based on complexity and the level of integration required. Each script is tailor-made, with optional encrypted delivery, and includes post-purchase support.</p>
+        <button onclick="abrirContato()">Contact</button>
+      </div>
+    </section>
+    <footer id="contato">
+      <p>© 2025 FastScripts. We are not responsible for misuse. Scripts are intended solely to enhance your in-game quality of life. Use responsibly.</p>
+    </footer>
+    <script>
+      function fecharModal() {
+        document.getElementById("modalContato").style.display = "none";
+      }
+      window.onclick = function(event) {
+        const modal = document.getElementById("modalContato");
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      }
+
+      function abrirContato() {
+        document.getElementById("modalContato").style.display = "flex";
+      }
+
+      function fecharContato() {
+        document.getElementById("modalContato").style.display = "none";
+      }
+    </script>
+  </body>
+</html>
